@@ -22,7 +22,7 @@
         <h2>Summary</h2>
         <p>
           Computer Engineering Technology student seeking an Embedded Systems / IoT Internship. Experience in PCB
-          assembly and testing at an electronics manufacturer, and C/C++ firmware for ESP32, STM32 and Edge AI.
+          assembly and testing at an electronics manufacturer, and C/C++ firmware for 8051/8052, Arduino, ESP8266, ESP32, STM32, Raspberry Pi and Edge AI.
         </p>
       </section>
 
@@ -94,16 +94,30 @@
             <li>Developed ESP32 firmware for a real-time heart rate and SpO2 monitor (MAX30102 over I2C) with OLED display.</li>
           </ul>
         </div>
+
+        <div class="entry">
+          <h3>
+            <span>Countdown Timer with Relay Control</span>
+            <span class="when">12/2026 - Present</span>
+          </h3>
+          <div class="meta"><span>STC89C52 (8052), Embedded C, Keil C51, Proteus</span></div>
+          <ul>
+            <li>Developed modular bare-metal firmware for a timer of up to 99:59, set with 4 push buttons, that switches a relay and buzzer when the countdown ends.</li>
+            <li>Designed a non-blocking finite state machine on a 10 ms Timer2 tick, with 30 ms button debouncing and hold-to-repeat.</li>
+            <li>Multiplexed a 4-digit 7-segment display through a 74HC138 using a 1 ms Timer1 interrupt.</li>
+            <li>Designed and simulated the circuit blocks in Proteus, including an optocoupler-isolated relay driver with flyback protection.</li>
+          </ul>
+        </div>
       </section>
 
       <section>
         <h2>Technical Skills</h2>
         <ul class="skills">
-          <li><strong>Languages &amp; MCUs:</strong> C, C++, Python (basic); STM32F103C8T6 (Cortex-M3), ESP32, ESP8266, Arduino, Raspberry Pi 3B+</li>
-          <li><strong>Frameworks &amp; Edge AI:</strong> FreeRTOS (basic), Arduino Framework, Embedded Linux (basic), Edge Impulse.</li>
+          <li><strong>Languages &amp; MCUs:</strong> C, C++, Python (basic); STC89C52/AT89C52 (8051/8052), STM32F103C8T6 (Cortex-M3), Arduino, ESP8266, ESP32, Raspberry Pi</li>
+          <li><strong>Frameworks &amp; Edge AI:</strong> FreeRTOS (basic), Arduino Framework, ESP-IDF, Embedded Linux (basic), Edge Impulse.</li>
           <li><strong>Hardware &amp; Assembly:</strong> PCB assembly, SMD/through-hole soldering, hot-air rework, BOM preparation, schematic and footprint reading, PCB reverse engineering</li>
-          <li><strong>Protocols &amp; IoT:</strong> I2C, SPI, UART, One-Wire, ESP-NOW, AT commands, ADC, GPIO, PWM, Interrupt; Blynk IoT, Firebase Realtime Database, MQTT (basic)</li>
-          <li><strong>Debugging &amp; Tools:</strong> Multimeter; Git/GitHub, VS Code, PlatformIO, Arduino IDE, STM32CubeMX, Keil uVision, Proteus, KiCad</li>
+          <li><strong>Protocols &amp; IoT:</strong> I2C, SPI, UART, One-Wire, ESP-NOW, AT commands, ADC, GPIO, PWM, Timers, Interrupts; Blynk IoT, Firebase Realtime Database, MQTT (basic)</li>
+          <li><strong>Debugging &amp; Tools:</strong> Multimeter; Git/GitHub, VS Code, PlatformIO, Arduino IDE, ESP-IDF, STM32CubeMX, Keil uVision, Proteus, KiCad</li>
         </ul>
       </section>
 
